@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building a Dynamic Profile Card with JavaScript DOM Manipulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="Card-container"></div>
+
+
+    <script>
+        let container = document.getElementById('Card-container')
+        console.log(container)
+
+        let card = document.createElement("div");
+        card.classList.add("card");
+
+        container.appendChild(card)
+
+
+        let img = document.createElement("img");
+        img.src = "avatar.png";
+
+        card.appendChild(img)
+
+
+        let h2 = document.createElement("h2")
+        h2.textContent = "Jane Smith"
+
+        card.appendChild(h2);
+
+        let job = document.createElement("p")
+        job.textContent = "Web Developer"
+        
+        card.appendChild(job)
+
+
+    </script>
+</body>
+</html>
